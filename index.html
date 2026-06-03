@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Blog | Local Storage</title>
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="logo">
+        <h1>📝 Frontend Blog</h1>
+      </div>
+      <div class="nav-buttons">
+        <button class="nav-btn active" data-page="allPosts">
+          📖 All Posts
+        </button>
+        <button class="nav-btn" data-page="newPost">✨ New Post</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- ALL POSTS PAGE -->
+      <div id="allPostsPage" class="page active-page">
+        <h2 style="margin-bottom: 1rem; font-weight: 600">📌 All Stories</h2>
+        <div id="postsContainer" class="posts-grid">
+          <!-- dynamic posts injected -->
+        </div>
+      </div>
+
+      <!-- NEW / EDIT POST PAGE (shared form) -->
+      <div id="newPostPage" class="page">
+        <div class="form-card">
+          <h2 id="formTitle">➕ Create new post</h2>
+          <input
+            type="text"
+            id="postTitle"
+            placeholder="Post title"
+            autocomplete="off"
+          />
+          <textarea
+            id="postContent"
+            placeholder="Write your thoughts here..."
+          ></textarea>
+          <input type="hidden" id="editId" value="" />
+          <button id="savePostBtn" class="btn-primary">✨ Publish Post</button>
+          <button
+            id="cancelEditBtn"
+            class="btn-primary"
+            style="background: #94a3b8; margin-top: 0.8rem; display: none"
+          >
+            Cancel Edit
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
